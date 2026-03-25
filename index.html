@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>🧁Minhas Receitas & Tarefas de Cozinha</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <h1>🧁Lista de Receitas & Tarefas🧁</h1>
+
+  <div class="container">
+    <input type="text" id="inputTarefa" placeholder="Adicione sua receita/tarefa!">
+    <button onclick="adicionarTarefa()">Adicionar</button>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Receita / Tarefa</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+    <tbody id="tabelaTarefas">
+    </tbody>
+  </table>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
